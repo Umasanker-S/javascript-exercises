@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h1 class="dem">hello</h1>
+<h2 class="dem">user</h2>
+
+<button onclick="changeColor(); changeText();">Tap</button>
+
+<script>
+function changeColor() {
+    document.getElementsByClassName("dem")[1].style.color = "red";
+}
+
+function changeText() {
+    document.getElementsByClassName("dem")[0].textContent = "Welcome";
+}
+</script>
+
+</body>
+</html> 

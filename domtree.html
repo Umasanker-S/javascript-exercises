@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<title>page</title>
+<body>
+    <h1 id="msg">flower</h1>
+<button onclick="changecolor()">change colour</button>
+
+    <h1 id="title">POWER HOUSE</h1>
+<button onclick="changetext()">
+    Tap to open
+</button> 
+<script>
+    function changetext(){
+    document.getElementById("title").innerText="GONE";
+    }
+        
+    function changecolor(){
+    document.getElementById("msg").style.color ="red";
+    } 
+</script>
+</body>
+</html>
